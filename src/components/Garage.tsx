@@ -60,14 +60,14 @@ const projects: Project[] = [
     image: "/gt.webp",
   },
   {
-    id: "hospital",
-    name: "MediCore",
-    class: "Utility Class · Hospital Management",
+    id: "ToSpec",
+    name: "Photoshop",
+    class: "Utility Class · Photo resizing",
     description:
-      "Full-stack hospital management platform covering patients, staff, appointments, and complex multi-entity relationships.",
-    engine: ["SQL", "Backend API", "Database Design"],
+      "A simple photo resizing tool built with React and TypeScript ,  Fastapi for aspirant filling govt exam forms that have very strict specification for uploading photo or pdf.",
+    engine: ["FastAPI", "Backend API", "Database Design"],
     status: "in-garage",
-    github: "https://github.com/Drxquantam/Hospital-Management-System-Project-",
+    github: "https://github.com/Drxquantam/ToSpec",
     image: "/defender.webp",
   },
 ];
